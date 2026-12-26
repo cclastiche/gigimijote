@@ -535,7 +535,7 @@ const RECETTES=[
   {t:"Terminer avec la feta émiettée et la ciboulette ciselée. Goûter et ajuster l'assaisonnement.",note:"Se déguste chaud, tiède ou froid. Se conserve 2 jours au frigo."}]},
 {id:"ragu-nonna",ajout:"2026-12-26",index:["bœuf","porc","tomate","carotte","céleri","oignon"],titre:"Ragù della nonna",types:["plat"],famille:"viande",pour:"6 personnes",cuisson:"4 h au moins",
  source:"Recette de Clara, d'après Nonna Silvi (nonnasilviofficial) sur Instagram",original:"img/ragu-nonna-original.jpg",
- lien:{type:"compte",nom:"Nonna Silvi, sur Instagram",url:"https://www.instagram.com/nonnasilviofficial/"},
+ lien:{type:"source",nom:"Nonna Silvi, sur Instagram (en italien)",url:"https://www.instagram.com/reel/CzuCzSvLiqU/"},
  cles:["ragoût","sauce bolognaise","sauce tomate","bœuf haché","porc haché","passata","vin rouge","soffritto","pâtes","italien","plat mijoté","huile d'olive"],
  ingredients:[{l:[{t:"400 g de bœuf haché"},{t:"200 g de porc haché"},{t:"500 ml de passata de tomate"},{t:"150 ml de vin rouge"},{t:"2 carottes"},{t:"1 branche de céleri"},{t:"2 oignons"},{t:"Huile d'olive"},{t:"Sel"}]}],
  etapes:[

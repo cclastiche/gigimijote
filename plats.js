@@ -85,7 +85,7 @@ const PLATS={
 "minestrone":{"n":"Minestrone","d":"minestrone"},
 "cocos-paimpol":{"n":"Cocos de Paimpol au chorizo","d":"cocos","f":"viande"},
 "lasagnes-aubergines":{"n":"Lasagnes d'aubergines","d":"lasagnes-aubergines"},
-"tarte-cerises":{"n":"Tarte aux cerises","d":"tartecerises","g":"tartes"},
+"tarte-cerises":{"n":"Tarte aux cerises","p":"r","d":"tartecerises","g":"tartes"},
 "tiramisu-fraises":{"n":"Tiramisu aux fraises","d":"tiramisufraise","g":"cuillere"},
 "tarte-peches":{"n":"Tarte aux pêches et romarin","p":"c","g":"tartes"},
 "lasagnes-citron":{"n":"Lasagnes au citron","p":"r","d":"lasagnes-citron","g":"cuillere"},

@@ -5,7 +5,7 @@
 const PLATS={
 "tajine":{"n":"Tajine de poulet aux citrons","p":"r"},
 "aubergines":{"n":"Aubergines grillées au tahini","p":"r","d":"aubergine"},
-"crumble-sardines":{"n":"Crumble de sardines","p":"c"},
+"crumble-sardines":{"n":"Crumble de sardines","d":"boite-sardines"},
 "madeleines":{"n":"Madeleines à l'huile d'olive","p":"r","d":"madeleine","g":"petits"},
 "saint-jacques":{"n":"Saint-Jacques de FRG","d":"saintjacques"},
 "sables-sales":{"n":"Sablés salés","d":"sables"},

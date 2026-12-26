@@ -13,7 +13,8 @@ Site statique, sans étape de construction : ouvrir `index.html` depuis n'import
 | `dessins.js` | L'ancienne palette (`P`) et les anciens dessins, utilisés en secours. |
 | `design.js` | La logique du design : palette, rôles, ambiances, polices. Même fichier dans l'atelier. |
 | `design-livre.js` | Lit le design enregistré et reçoit les essais de l'atelier. |
-| `outils/verifier.js` | Contrôle de toutes les pages avant publication. |
+| `outils/verifier.js` | Contrôle de toutes les pages et de toutes les fiches avant publication. |
+| `outils/photo.py` | Prépare la photo ronde d'un plat et la feuille d'origine. |
 | `img/` | Photos et feuilles d'origine. |
 | `img/plats/` | Plats découpés, photos rondes, illustrations. |
 | `img/ingredients/` | Dessins des ingrédients. |
@@ -26,7 +27,11 @@ Site statique, sans étape de construction : ouvrir `index.html` depuis n'import
 - Le texte passe devant les images. Le nom d'une catégorie est juste au-dessus de son image.
 - Une photo est découpée. Trop difficile à découper : elle reste ronde. Découpe laide ou photo floue : illustration.
 - Une illustration montre un seul plat simple, sous son meilleur angle, sans ombre au sol ni ingrédients autour.
+- L'illustration est dessinée en grand et l'ingrédient principal se reconnaît tout de suite. Pas d'empilement en tour, pas de kaki partout.
+  Angle : gâteaux et volailles de trois quarts, cannelés et mille-feuilles de côté, le rond vu du dessus seulement quand il s'y prête.
+  Modèles à suivre : `saintjacques`, `canneles`, `millefeuille`.
 - Pas de bordure blanche autour des photos. Pas de compteur de recettes ni d'ingrédients.
+- Dans les listes, un plat montre son image et son nom, sans le temps de cuisson. Les temps sont sur la fiche.
 - Les vraies photos passent d'abord, surtout sur l'accueil.
 - Boutons d'au moins 52 px de haut sur téléphone, 56 px ailleurs. Texte des recettes d'au moins 17 px.
 - Une recette peut être à deux endroits : un cake végétarien est dans Cakes salés et dans Végétarien.

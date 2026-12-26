@@ -25,4 +25,24 @@ s.listen(0,async()=>{const base=`http://localhost:${s.address().port}${PRE}`,b=a
  // Chaque image citée existe.
  const src=fs.readFileSync(RACINE+'/recettes.js','utf8');
  for(const f of new Set(src.match(/img\/[\w./-]+\.(jpg|png|webp|svg)/g)))if(!fs.existsSync(path.join(RACINE,f))){console.log('fichier absent : '+f);mal++}
+ // Chaque fiche suit le mode d'emploi (CLAUDE.md).
+ const {R,P,F}=new Function(src+';'+fs.readFileSync(RACINE+'/plats.js','utf8')+';return {R:RECETTES,P:PLATS,F:FAMILLES}')();
+ const connus=new Set([...Object.values(F).flat(),'lait']),la=f=>fs.existsSync(path.join(RACINE,f)),dit=(r,m)=>{console.log(`${r.id} : ${m}`);mal++};
+ for(const r of R){const p=P[r.id];
+  for(const k of ['ajout','titre','index','types','cles','ingredients','etapes'])if(!r[k])dit(r,'il manque '+k);
+  if(!/^[a-z0-9-]+$/.test(r.id))dit(r,'id : minuscules, chiffres et tirets seulement');
+  if(!/^\d{4}-\d\d-\d\d$/.test(r.ajout||''))dit(r,'ajout doit être une date AAAA-MM-JJ');
+  (r.index||[]).filter(i=>!connus.has(i)).forEach(i=>dit(r,`« ${i} » n'est pas dans FAMILLES`));
+  (r.types||[]).filter(x=>!['plat','entree','apero','dessert','sauce'].includes(x)).forEach(x=>dit(r,'type inconnu : '+x));
+  if(r.famille&&!['viande','poisson','vegetarien'].includes(r.famille))dit(r,'famille inconnue : '+r.famille);
+  if(r.lien&&!(['source','compte','proche'].includes(r.lien.type)&&r.lien.nom&&/^https:/.test(r.lien.url)))dit(r,'lien incomplet');
+  if(r.types?.includes('plat')&&!r.famille)dit(r,'plat sans famille');
+  if(!p){dit(r,'absente de plats.js');continue}
+  if(!p.n)dit(r,'pas de nom court');
+  if(!p.p&&!p.d)dit(r,'ni photo ni illustration');
+  if(p.p&&!['c','r'].includes(p.p))dit(r,'p doit être "c" ou "r"');
+  if(p.p)for(const x of ['','-s'])if(!la(`img/plats/${r.id}${x}.webp`))dit(r,`photo absente : img/plats/${r.id}${x}.webp`);
+  if(p.d&&!la(`img/plats/${p.d}.svg`))dit(r,`illustration absente : img/plats/${p.d}.svg`);
+  if(r.types?.includes('dessert')&&!['tartes','gateaux','cuillere','petits'].includes(p.g))dit(r,'dessert sans rayon (g)')}
+ for(const id in P)if(!R.some(r=>r.id===id))dit({id},'dans plats.js mais pas dans recettes.js');
  await b.close();s.close();process.exit(mal?1:0)});

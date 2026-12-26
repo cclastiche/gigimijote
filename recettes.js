@@ -545,7 +545,7 @@ const RECETTES=[
   {t:"Déglacer avec le vin rouge et laisser évaporer."},
   {t:"Ajouter la passata de tomate et saler."},
   {t:"Laisser mijoter à feu doux au moins 4 heures, en mélangeant régulièrement.",note:"Plus ça mijote, meilleur c'est. Peut se congeler en portions."}]},
-{id:"marry-me-lentils",ajout:"2026-12-26",index:["lentille","tomate","carotte","céleri","oignon","épinard"],titre:"Marry me lentils",types:["plat"],famille:"vegetarien",pour:"2 à 3 personnes",cuisson:"45 min",
+{id:"marry-me-lentils",ajout:"2026-12-26",index:["lentille","tomate","carotte","céleri","oignon","épinard"],titre:"Marry me lentils",types:["plat"],famille:"vegetarien",pour:"2 à 3 personnes",cuisson:"10 min pour les lentilles",
  source:"Recette de Clara, d'après gigi_goes_vegan sur Instagram",original:"img/marry-me-lentils-original.jpg",
  lien:{type:"source",nom:"Gigi Grassia, sur Instagram (en anglais)",url:"https://www.instagram.com/reel/C24qcnSoaO6/"},
  cles:["lentilles corail","tomates séchées","ail","romarin","concentré de tomates","lait végétal","soja","coco","avoine","bouillon de légumes","pousses d'épinards","levure maltée","basilic","végétalien","plat mijoté"],
@@ -556,7 +556,7 @@ const RECETTES=[
   {t:"Ajouter le concentré de tomates, les lentilles et les tomates séchées coupées."},
   {t:"Laisser toaster 1 à 2 min, puis verser progressivement le bouillon."},
   {t:"Incorporer le lait végétal, saler et poivrer."},
-  {t:"Laisser cuire environ 10 min, jusqu'à ce que les lentilles soient tendres.",doute:"la recette annonce 45 min de cuisson en tout"},
+  {t:"Laisser cuire environ 10 min, jusqu'à ce que les lentilles soient tendres."},
   {t:"Ajouter la levure maltée et les pousses d'épinards, et mélanger jusqu'à ce qu'ils soient fondus.",note:"Garnir avec un peu de yaourt ou de crème végétale et du basilic frais. Peut se préparer en avance et se congeler."}]}
 ];
 // Familles de l'index. Un ingrédient absent d'ici tombe dans « Autres ».

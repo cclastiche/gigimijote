@@ -89,7 +89,7 @@ const PLATS={
 "tiramisu-fraises":{"n":"Tiramisu aux fraises","d":"tiramisufraise","g":"cuillere"},
 "tarte-peches":{"n":"Tarte aux pêches et romarin","p":"c","g":"tartes"},
 "lasagnes-citron":{"n":"Lasagnes au citron","p":"r","d":"lasagnes-citron","g":"cuillere"},
-"tiramisu-pistache":{"n":"Tiramisu à la pistache","d":"tiramisupistache","g":"cuillere"},
+"tiramisu-pistache":{"n":"Tiramisu à la pistache","p":"r","d":"tiramisupistache","g":"cuillere"},
 "mille-feuilles":{"n":"Le vrai mille-feuilles","d":"millefeuille","g":"gateaux"},
 "gateau-chocolat-maman":{"n":"Gâteau au chocolat de maman","d":"chocomaman","g":"gateaux"},
 "fondant-speculos":{"n":"Fondant au spéculos","d":"speculos","g":"gateaux"},

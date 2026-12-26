@@ -518,7 +518,21 @@ const RECETTES=[
   {t:"Au dernier moment, verser le jus de citron et l'huile d'olive dans le saladier. Saler, poivrer et mélanger à nouveau délicatement."},
   {t:"Remplir un petit bol de préparation, tasser légèrement et le retourner dans l'assiette. Répéter l'opération pour les autres assiettes."},
   {t:"Ciseler la menthe sur chaque portion et servir bien frais."},
-  {t:"Astuce : préparer ce tartare au tout dernier moment, pour garder la fraîcheur, le croquant et la couleur vive du melon et du concombre."}]}
+  {t:"Astuce : préparer ce tartare au tout dernier moment, pour garder la fraîcheur, le croquant et la couleur vive du melon et du concombre."}]},
+{id:"salade-lentilles-butternut",ajout:"2026-12-26",index:["lentille","courge","feta","sardine","échalote"],titre:"Salade de lentilles, feta et butternut",types:["entree","plat"],famille:"poisson",pour:"2 à 3 personnes",prepa:"30 min",cuisson:"30 min",four:"200 °C",
+ source:"Recette de Clara, d'après whoogys sur Instagram",original:"img/salade-lentilles-butternut-original.jpg",
+ lien:{type:"source",nom:"Whoogy's, sur Instagram",url:"https://www.instagram.com/p/DPn5ruoDRx4/"},
+ cles:["lentilles vertes","butternut","courge","feta","sardines en boîte","échalote","ciboulette","moutarde","vinaigre","huile d'olive","paprika fumé","piment d'Espelette","salade"],
+ ingredients:[{l:[{t:"250 g de lentilles vertes"},{t:"1 échalote"},{t:"1 butternut"},{t:"200 g de feta"},{t:"1 boîte de sardines"},{t:"1 botte de ciboulette"},{t:"1 cuillère à soupe de moutarde"},{t:"1 cuillère à soupe de vinaigre"},{t:"5 cuillères à soupe d'huile d'olive"},{t:"1 cuillère à café de paprika fumé"},{t:"Sel, poivre, piment d'Espelette"}]}],
+ etapes:[
+  {t:"Préchauffer le four à 200 °C. Éplucher le butternut et le couper en petits cubes."},
+  {t:"Déposer les cubes sur une plaque, arroser d'huile d'olive et assaisonner. Enfourner 25 à 30 min, jusqu'à ce qu'ils soient bien dorés."},
+  {t:"Cuire les lentilles dans de l'eau bouillante salée 20 à 25 min. Égoutter et laisser tiédir."},
+  {t:"Émincer finement l'échalote, ciseler la ciboulette et émietter la feta."},
+  {t:"Préparer la vinaigrette : mélanger la moutarde, le vinaigre, 4 cuillères à soupe d'huile d'olive, le paprika fumé, le sel, le poivre et le piment d'Espelette."},
+  {t:"Dans un grand saladier, mélanger les lentilles tièdes avec la vinaigrette pour bien les imprégner.",note:"Les lentilles tièdes absorbent bien mieux la vinaigrette que froides."},
+  {t:"Ajouter le butternut rôti, l'échalote et les sardines égouttées et émiettées."},
+  {t:"Terminer avec la feta émiettée et la ciboulette ciselée. Goûter et ajuster l'assaisonnement.",note:"Se déguste chaud, tiède ou froid. Se conserve 2 jours au frigo."}]}
 ];
 // Familles de l'index. Un ingrédient absent d'ici tombe dans « Autres ».
 const FAMILLES={

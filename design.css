@@ -1,0 +1,43 @@
+/* DESIGN SYSTEM : les variables et leurs valeurs par défaut. Voir DESIGN.md.
+   Couleurs, polices et arrondi sont remplacés par design.js si un autre design est enregistré. */
+:root{
+color-scheme:light;
+/* Couleurs, nommées par rôle. « sur-x » est la couleur du texte posé sur x. */
+--fond:#FFE9A6;--encre:#1B2A66;--encre-douce:#5b5f78;--trait:#d1c399;
+--bandeau:#1B2A66;--sur-bandeau:#FFE9A6;
+--accent:#1B2A66;--sur-accent:#FFE9A6;
+--lien:#1B2A66;--lien-sur-carte:#1B2A66;
+--note:#FFE9A6;--sur-note:#1B2A66;
+--carte:#FFFAEC;--sur-carte:#1B2A66;--sur-carte-douce:#545e88;--trait-carte:#d1d0d1;
+--ombre:#8a5a0077;
+/* Polices */
+--police-titre:Caprasimo,Georgia,serif;
+--police-texte:Figtree,system-ui,sans-serif;
+/* Formes */
+--rayon:24px;--rayon-petit:9px;--pilule:99px;--filet:2.5px;--filet-fort:3px;
+--echelle:1; /* taille du texte, réglée par le design */
+--z:1; /* taille du texte des recettes, réglée par le lecteur avec A− et A+ */
+--papier:none; /* var(--papier-grain) pour un grain de papier */
+--papier-grain:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22240%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.5%20.12%22%20numOctaves%3D%223%22%20stitchTiles%3D%22stitch%22/%3E%3CfeColorMatrix%20values%3D%220%200%200%200%20.3%200%200%200%200%20.2%200%200%200%200%20.15%200%200%200%20-1.1%20.68%22/%3E%3C/filter%3E%3Crect%20width%3D%22240%22%20height%3D%22240%22%20filter%3D%22url%28%23n%29%22%20opacity%3D%22.3%22/%3E%3C/svg%3E");
+/* Tailles : téléphone */
+--t-page:104px;--t-fiche:62px;--t-h2:38px;--t-h3:27px;--t-carte:22px;--t-chapeau:25px;
+--t-corps:calc(20px*var(--echelle));--t-bouton:18px;--t-menu:15px;--t-petit:17px;
+--bouton:52px;--champ:60px;
+--gouttiere:20px;--section:40px;--entre-lignes:30px;--entre-colonnes:14px;
+--colonnes:2;--plat:100%;--menu-bas:calc(76px + env(safe-area-inset-bottom));--haut:68px;
+}
+/* Tablette */
+@media(min-width:600px){:root{
+--t-page:170px;--t-fiche:104px;--t-h2:48px;--t-h3:34px;--t-carte:25px;--t-chapeau:30px;
+--t-corps:calc(22px*var(--echelle));--t-bouton:19px;--t-menu:18px;--t-petit:18px;
+--bouton:56px;--champ:68px;
+--gouttiere:32px;--section:56px;--entre-lignes:42px;--entre-colonnes:22px;
+--colonnes:3;--menu-bas:0px;--haut:84px;
+}}
+/* Grande tablette et ordinateur */
+@media(min-width:1024px){:root{
+--t-page:238px;--t-fiche:150px;--t-h2:56px;--t-h3:38px;--t-carte:27px;--t-chapeau:32px;
+--t-corps:calc(24px*var(--echelle));--t-bouton:20px;--t-menu:20px;--t-petit:19px;
+--gouttiere:56px;--section:64px;--entre-lignes:48px;--entre-colonnes:24px;
+--colonnes:4;
+}}

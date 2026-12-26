@@ -14,7 +14,7 @@ const PLATS={
 "tournedos":{"n":"Tournedos sauce vierge","p":"r"},
 "turbot-poireaux":{"n":"Turbot aux poireaux","p":"r","d":"turbot-poireaux"},
 "flan-roxane":{"n":"Flan de Roxane","p":"c","g":"tartes"},
-"tiramisu-semifreddo":{"n":"Tiramisu semifreddo","d":"tiramisu","g":"cuillere"},
+"semifreddo-chocolat-noisettes":{"n":"Semifreddo chocolat noisettes","d":"semifreddo","g":"cuillere"},
 "saumon-miso":{"n":"Saumon, poireau et miso","p":"r"},
 "pain-epices-lulu":{"n":"Pain d'épices de Lulu","d":"painepices","g":"gateaux"},
 "riz-four":{"n":"Riz au four","d":"riz"},

@@ -544,7 +544,20 @@ const RECETTES=[
   {t:"Ajouter les viandes hachées et les faire dorer."},
   {t:"Déglacer avec le vin rouge et laisser évaporer."},
   {t:"Ajouter la passata de tomate et saler."},
-  {t:"Laisser mijoter à feu doux au moins 4 heures, en mélangeant régulièrement.",note:"Plus ça mijote, meilleur c'est. Peut se congeler en portions."}]}
+  {t:"Laisser mijoter à feu doux au moins 4 heures, en mélangeant régulièrement.",note:"Plus ça mijote, meilleur c'est. Peut se congeler en portions."}]},
+{id:"marry-me-lentils",ajout:"2026-12-26",index:["lentille","tomate","carotte","céleri","oignon","épinard"],titre:"Marry me lentils",types:["plat"],famille:"vegetarien",pour:"2 à 3 personnes",cuisson:"45 min",
+ source:"Recette de Clara, d'après gigi_goes_vegan sur Instagram",original:"img/marry-me-lentils-original.jpg",
+ lien:{type:"source",nom:"Gigi Grassia, sur Instagram (en anglais)",url:"https://www.instagram.com/reel/C24qcnSoaO6/"},
+ cles:["lentilles corail","tomates séchées","ail","romarin","concentré de tomates","lait végétal","soja","coco","avoine","bouillon de légumes","pousses d'épinards","levure maltée","basilic","végétalien","plat mijoté"],
+ ingredients:[{l:[{t:"1 branche de céleri"},{t:"1 carotte"},{t:"1 petit oignon blanc"},{t:"2 gousses d'ail"},{t:"300 g de lentilles corail sèches"},{t:"1 cuillère à soupe d'huile de tomates séchées"},{t:"Romarin frais"},{t:"1 cuillère à soupe de concentré de tomates"},{t:"10 à 12 tomates séchées"},{t:"200 ml de lait végétal (soja, coco ou avoine)"},{t:"700 ml de bouillon de légumes"},{t:"Une poignée de pousses d'épinards"},{t:"4 à 5 cuillères à soupe de levure maltée"},{t:"Sel, poivre"}]}],
+ etapes:[
+  {t:"Ciseler le céleri, la carotte, l'oignon et l'ail."},
+  {t:"Dans une poêle, les faire revenir avec l'huile de tomates séchées et le romarin."},
+  {t:"Ajouter le concentré de tomates, les lentilles et les tomates séchées coupées."},
+  {t:"Laisser toaster 1 à 2 min, puis verser progressivement le bouillon."},
+  {t:"Incorporer le lait végétal, saler et poivrer."},
+  {t:"Laisser cuire environ 10 min, jusqu'à ce que les lentilles soient tendres.",doute:"la recette annonce 45 min de cuisson en tout"},
+  {t:"Ajouter la levure maltée et les pousses d'épinards, et mélanger jusqu'à ce qu'ils soient fondus.",note:"Garnir avec un peu de yaourt ou de crème végétale et du basilic frais. Peut se préparer en avance et se congeler."}]}
 ];
 // Familles de l'index. Un ingrédient absent d'ici tombe dans « Autres ».
 const FAMILLES={

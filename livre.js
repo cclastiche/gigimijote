@@ -22,8 +22,7 @@ function mets(r,t='220px',vite){
  if(p.d)return `<span class="mets d"><img src="img/plats/${p.d}.svg" alt=""${l} decoding="async"></span>`;
  if(r.photo)return `<span class="mets r"><img src="${esc(r.photo)}" alt=""${l}></span>`;
  const d=DESSINS[DE[r.id]];return `<span class="mets r">${d?`<img src="data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="50 0 200 200"><rect x="50" width="200" height="200" fill="${DESIGN().pal.creme}"/>${d.d()}</svg>`)}" alt="">`:''}</span>`}
-const temps=r=>(r.cuisson||'').replace(/ ?\(.*?\)/g,'').replace(/^environ |^env\. ?/,'').replace(/ env(iron|\.).*$/,'').split(/, | ou plus| au | sous | après| pour | en tout/)[0];
-const carte=r=>`<a class="carte" href="#${r.id}">${mets(r)}<span class="nom">${esc(nom(r))}</span>${temps(r)?`<span class="temps">${esc(temps(r))}</span>`:''}</a>`;
+const carte=r=>`<a class="carte" href="#${r.id}">${mets(r)}<span class="nom">${esc(nom(r))}</span></a>`;
 const grille=(l,c='')=>`<div class="grille ${c}">${l.map(carte).join('')}</div>`;
 // Les vraies photos d'abord.
 const rang=r=>pl(r).p==='c'?0:pl(r).p?1:2,beaux=l=>[...l].sort((a,b)=>rang(a)-rang(b)||parTitre(a,b));

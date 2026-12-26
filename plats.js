@@ -113,7 +113,7 @@ const PLATS={
 "poulet-trois-tasses":{"n":"Poulet aux trois tasses","p":"r","d":"tasses"},
 "aubergines-pizza":{"n":"Aubergines façon pizza","p":"r"},
 "lasagnes-saumon":{"n":"Lasagnes de saumon","d":"lasagnesaumon"},
-"tartare-melon-feta":{"n":"Tartare melon, feta, menthe","d":"tartare-melon"},
+"tartare-melon-feta":{"n":"Tartare melon, feta, menthe","p":"r","d":"tartare-melon"},
 "salade-lentilles-butternut":{"n":"Salade de lentilles, butternut","p":"r"},
 "ragu-nonna":{"n":"Ragù della nonna","p":"r"}
 };

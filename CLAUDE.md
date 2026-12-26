@@ -19,5 +19,5 @@ Pour revenir en arrière : `git revert`, jamais de réécriture de l'historique.
 
 - Personnes privées : prénom et initiale (« Muriel G. »), dans le texte et sur l'image de la feuille. Masquer le reste du nom avant le commit, car l'historique est public. Les auteurs publics restent cités en entier.
 - Toutes les feuilles d'origine et toutes les photos sont gardées.
-- Le titre est « Les recettes de Maman ». Le nom du domaine n'est écrit nulle part sur les pages.
-- Chemins relatifs et liens en `#`. Garder la balise `noindex`.
+- Le titre est « Les recettes de Maman ». « Gigi mijote » n'est jamais visible sur les pages : seulement dans l'adresse et dans les données pour Google (`index.html`).
+- Chemins relatifs et liens en `#`. Le site doit rester trouvable sur Google : pas de `noindex`. `robots.txt` écarte seulement les feuilles d'origine.

@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /img/*-original.jpg
+
+Sitemap: https://gigimijote.fr/sitemap.xml

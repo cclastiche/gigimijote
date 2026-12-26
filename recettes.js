@@ -532,7 +532,19 @@ const RECETTES=[
   {t:"Préparer la vinaigrette : mélanger la moutarde, le vinaigre, 4 cuillères à soupe d'huile d'olive, le paprika fumé, le sel, le poivre et le piment d'Espelette."},
   {t:"Dans un grand saladier, mélanger les lentilles tièdes avec la vinaigrette pour bien les imprégner.",note:"Les lentilles tièdes absorbent bien mieux la vinaigrette que froides."},
   {t:"Ajouter le butternut rôti, l'échalote et les sardines égouttées et émiettées."},
-  {t:"Terminer avec la feta émiettée et la ciboulette ciselée. Goûter et ajuster l'assaisonnement.",note:"Se déguste chaud, tiède ou froid. Se conserve 2 jours au frigo."}]}
+  {t:"Terminer avec la feta émiettée et la ciboulette ciselée. Goûter et ajuster l'assaisonnement.",note:"Se déguste chaud, tiède ou froid. Se conserve 2 jours au frigo."}]},
+{id:"ragu-nonna",ajout:"2026-12-26",index:["bœuf","porc","tomate","carotte","céleri","oignon"],titre:"Ragù della nonna",types:["plat"],famille:"viande",pour:"6 personnes",cuisson:"4 h au moins",
+ source:"Recette de Clara, d'après Nonna Silvi (nonnasilviofficial) sur Instagram",original:"img/ragu-nonna-original.jpg",
+ lien:{type:"compte",nom:"Nonna Silvi, sur Instagram",url:"https://www.instagram.com/nonnasilviofficial/"},
+ cles:["ragoût","sauce bolognaise","sauce tomate","bœuf haché","porc haché","passata","vin rouge","soffritto","pâtes","italien","plat mijoté","huile d'olive"],
+ ingredients:[{l:[{t:"400 g de bœuf haché"},{t:"200 g de porc haché"},{t:"500 ml de passata de tomate"},{t:"150 ml de vin rouge"},{t:"2 carottes"},{t:"1 branche de céleri"},{t:"2 oignons"},{t:"Huile d'olive"},{t:"Sel"}]}],
+ etapes:[
+  {t:"Préparer un soffritto : hacher les carottes, le céleri et les oignons."},
+  {t:"Les faire revenir dans l'huile d'olive jusqu'à légère coloration."},
+  {t:"Ajouter les viandes hachées et les faire dorer."},
+  {t:"Déglacer avec le vin rouge et laisser évaporer."},
+  {t:"Ajouter la passata de tomate et saler."},
+  {t:"Laisser mijoter à feu doux au moins 4 heures, en mélangeant régulièrement.",note:"Plus ça mijote, meilleur c'est. Peut se congeler en portions."}]}
 ];
 // Familles de l'index. Un ingrédient absent d'ici tombe dans « Autres ».
 const FAMILLES={

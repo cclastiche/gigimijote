@@ -114,7 +114,8 @@ const PLATS={
 "aubergines-pizza":{"n":"Aubergines façon pizza","p":"r"},
 "lasagnes-saumon":{"n":"Lasagnes de saumon","d":"lasagnesaumon"},
 "tartare-melon-feta":{"n":"Tartare melon, feta, menthe","d":"tartare-melon"},
-"salade-lentilles-butternut":{"n":"Salade de lentilles, butternut","p":"r"}
+"salade-lentilles-butternut":{"n":"Salade de lentilles, butternut","p":"r"},
+"ragu-nonna":{"n":"Ragù della nonna","p":"r"}
 };
 // Ingrédients dessinés, dans img/ingredients/<nom sans accents>.svg
 const DESSINES=new Set("agneau ail amande artichaut aubergine banane betterave boeuf bok-choy boulgour cabillaud cafe carotte celeri-rave celeri cerise champignon chataigne cheddar chevre chocolat chorizo chou-fleur chou citron-vert citron comte concombre courge courgette creme-fraiche creme-liquide creme crevette echalote epinard espadon fenouil feta figue foie-gras fraise framboise fromage-blanc gruyere halloumi haricot-blanc haricot-vert huile-d-olive jambon lait-de-coco lait lardons lavande lentille mangue mascarpone melon miel miso mozzarella noisette noix oeuf oignon olive orange parmesan pates peche pesto petit-pois piment pintade pistache poire poireau pois-chiche poivron pomme-de-terre pomme porc poulet pruneau raisin rhubarbe ricotta riz roquefort saint-jacques salade sardine saucisse saumon sesame thym tomate truite turbot vanille veau yaourt".split(' '));

@@ -557,7 +557,21 @@ const RECETTES=[
   {t:"Laisser toaster 1 à 2 min, puis verser progressivement le bouillon."},
   {t:"Incorporer le lait végétal, saler et poivrer."},
   {t:"Laisser cuire environ 10 min, jusqu'à ce que les lentilles soient tendres."},
-  {t:"Ajouter la levure maltée et les pousses d'épinards, et mélanger jusqu'à ce qu'ils soient fondus.",note:"Garnir avec un peu de yaourt ou de crème végétale et du basilic frais. Peut se préparer en avance et se congeler."}]}
+  {t:"Ajouter la levure maltée et les pousses d'épinards, et mélanger jusqu'à ce qu'ils soient fondus.",note:"Garnir avec un peu de yaourt ou de crème végétale et du basilic frais. Peut se préparer en avance et se congeler."}]},
+{id:"salade-haricots-thon",ajout:"2026-12-26",index:["haricot blanc","thon","tomate","olive","citron"],titre:"Salade protéinée aux haricots blancs et thon",types:["entree","plat"],famille:"poisson",pour:"4 personnes",prepa:"15 à 20 min",
+ source:"Recette de Clara, d'après louloukitchen_ sur Instagram",original:"img/salade-haricots-thon-original.jpg",
+ lien:{type:"source",nom:"louloukitchen_, sur Instagram",url:"https://www.instagram.com/reel/DI528DKIHCu/"},
+ cles:["haricots blancs","thon","thon en boîte","tomates séchées","olives Kalamata","persil","huile d'olive","vinaigre","sardines","maquereau","salade","sans cuisson"],
+ ingredients:[{l:[{t:"250 g de haricots blancs cuits"},{t:"4 à 5 tomates séchées"},{t:"1 tomate fraîche"},{t:"Quelques olives Kalamata"},{t:"1/2 botte de persil"},{t:"1 citron"},{t:"3 cuillères à soupe d'huile d'olive"},{t:"1 cuillère à soupe de vinaigre"},{t:"Sel"},{t:"1 morceau de thon, frais ou en boîte de qualité",note:"Le thon peut être remplacé par des sardines ou du maquereau."}]}],
+ etapes:[
+  {t:"Égoutter et rincer les haricots blancs si nécessaire."},
+  {t:"Faire bouillir la tomate fraîche 1 min, la peler, puis la couper en dés.",note:"La tomate sans peau rend la salade plus digeste."},
+  {t:"Couper les tomates séchées en morceaux."},
+  {t:"Dénoyauter et couper les olives Kalamata."},
+  {t:"Ciseler le persil."},
+  {t:"Mélanger dans un saladier les haricots, les tomates, les olives et le persil."},
+  {t:"Ajouter le thon émietté."},
+  {t:"Assaisonner avec l'huile d'olive, le vinaigre, le jus de citron et le sel.",note:"Peut se préparer en avance, encore meilleur après 1 à 2 h au frais."}]}
 ];
 // Familles de l'index. Un ingrédient absent d'ici tombe dans « Autres ».
 const FAMILLES={

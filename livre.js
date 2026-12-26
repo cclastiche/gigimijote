@@ -68,7 +68,7 @@ function accueil(){
  $('page').innerHTML=`<div class="in"><h1 class="titre-livre"><span class="p">Les recettes de</span> <span class="g">Maman</span></h1>
  <div class="recherche"><div class="champ">${LOUPE}<input id="cherche" type="text" enterkeyhint="search" autocomplete="off" autocapitalize="off" aria-label="Chercher une recette, un ingrédient ou une personne" placeholder="Chercher : poulet, tajine, Lulu…" value="${esc(S.q)}"><button id="efface" hidden>Effacer</button></div><div class="hors-recherche" style="display:contents">${vue==='accueil'?reprise():''}</div></div>
  <div id="resultats"></div></div>
- <div class="hors-recherche"><div class="in"><div class="trois">${grand('entrees','Entrées','couronne-saumon')}${grand('plats','Plats','tajine')}${grand('desserts','Desserts','flan-parisien')}</div><div class="tout"><a class="bt" href="#recettes">Toutes les recettes</a></div></div>
+ <div class="hors-recherche"><div class="in"><div class="trois">${grand('entrees','Entrées','couronne-saumon')}${grand('plats','Plats','tajine')}${grand('desserts','Desserts','flan-roxane')}</div><div class="tout"><a class="bt" href="#recettes">Toutes les recettes</a></div></div>
  <section class="idees nuit"><div class="in"><h2>Envie d'une idée ?</h2><div class="deux">
  <div class="idee"><div class="im"><img src="img/ingredients/citron.svg" alt=""><img src="img/ingredients/tomate.svg" alt=""></div><div><h3>Avec ce qu'il y a dans le frigo</h3><a class="bt plein" href="#frigo">Ouvrir le frigo</a></div></div>
  <div class="idee"><div class="im">${CLOCHE}</div><div><h3>Surprise sous la cloche</h3><button class="bt plein" data-idee="plat">Soulever la cloche</button></div></div></div></div></section>
